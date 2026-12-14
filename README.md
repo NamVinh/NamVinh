@@ -54,6 +54,11 @@ I turn Figma designs into fast, accessible **React** and **Next.js** pages with 
 ---
 
 ### 🌟 Connect With Me
+<p align="left">
+  <a href="https://www.linkedin.com/in/nam-vinh/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:dnamvinh@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
 - 💼 **Freelance:** Fiverr (`namvinh1606`), gig launching soon: Figma → React / Next.js + Tailwind
 
 ---
